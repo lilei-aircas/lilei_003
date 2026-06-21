@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SatelliteOrbitData>
+    <Header>
+        <Created>2026-06-21T00:00:00.000Z</Created> <!-- 我可以放当前时间 -->
+        <CoordinateSystem>ICRF</CoordinateSystem>
+    </Header>
+    <Satellite>
+        <Name>LW01</Name>
+        <OrbitEpoch>2026-06-19T00:00:00.000Z</OrbitEpoch>
+        <ClassicalOrbitElements>
+            <SemiMajorAxis unit="km">6912</SemiMajorAxis>
+            <Eccentricity>0.0</Eccentricity>
+            <Inclination unit="deg">95</Inclination>
+            <ArgOfPerigee unit="deg">0</ArgOfPerigee>
+            <RAAN unit="deg">0</RAAN> <!-- 升交点赤经 -->
+            <TrueAnomaly unit="deg">0</TrueAnomaly>
+        </ClassicalOrbitElements>
+    </Satellite>
+</SatelliteOrbitData>

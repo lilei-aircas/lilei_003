@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CameraParameters>
+    <!-- 成像模式 -->
+    <ImagingMode>Panchromatic</ImagingMode>
+    
+    <!-- Maximum and minimum imaging distance -->
+    <MaxImagingDistance unit="km">60</MaxImagingDistance>
+    <MinImagingDistance unit="km">1</MinImagingDistance>
+    
+    <!-- 视场：水平和垂直均为0.15° -->
+    <FieldOfView unit="deg">
+        <Horizontal>0.15</Horizontal>
+        <Vertical>0.15</Vertical>
+    </FieldOfView>
+    
+    <!-- 帧频 -->
+    <FrameRate unit="fps">1</FrameRate>
+    
+    <!-- 空间分辨率（角分辨率） -->
+    <SpatialResolution unit="μrad">≤1.6</SpatialResolution>
+    
+    <!-- 静态调制传递函数 -->
+    <StaticMTF>≥0.1</StaticMTF>
+    
+    <!-- 量化位数 -->
+    <Quantization unit="bit">14</Quantization>
+    
+    <!-- 动态范围 -->
+    <DynamicRange unit="dB">≥70</DynamicRange>
+    
+    <!-- 曝光时间 -->
+    <ExposureTime unit="ms">4</ExposureTime>
+    
+    <!-- 图像峰值信噪比（无单位，通常为dB，此处保留数值） -->
+    <ImagePeakSignalToNoiseRatio>≥30</ImagePeakSignalToNoiseRatio>
+    
+    <!-- 相机转台跟踪性能 -->
+    <Gimbal>
+        <TrackingSpeed unit="deg/s">8</TrackingSpeed>
+        <TrackingAcceleration unit="deg/s²">4</TrackingAcceleration>
+    </Gimbal>
+</CameraParameters>

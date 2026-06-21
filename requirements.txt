@@ -1,0 +1,7 @@
+numpy>=1.21
+scipy>=1.9
+astropy>=5.1
+sgp4>=2.20
+trimesh>=4.0
+# 可选: 加速 GLB 解析
+pygltflib>=1.16
